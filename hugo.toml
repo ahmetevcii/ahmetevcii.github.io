@@ -1,0 +1,3 @@
+baseURL = "https://ahmetevcii.github.io/"
+title = "Ahmet's Technical Blog"
+theme = "hugo-goa"
