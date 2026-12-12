@@ -1,3 +1,37 @@
 baseURL = "https://ahmetevcii.github.io/"
-title = "Ahmet's Technical Blog"
+languageCode = "en-US"
+title = "Ahmet Evci"
 theme = "hugo-goa"
+
+[params]
+author = "Ahmet Evci"
+intro = "Data Science and Analytics student"
+description = "Learning in public: machine learning, deep learning and HPC. Notes, projects and lessons from my journey."
+dateformat = "Jan 2, 2006"
+
+[params.meta]
+description = "Technical blog about machine learning, deep learning and high performance computing"
+keywords = "blog,machine learning,deep learning,hpc,data science,python"
+
+[params.social]
+github = "ahmetevcii"
+
+[params.extra]
+copyright = "(c) 2026. Ahmet Evci."
+poweredby = true
+highlightjs = true
+socialmarkup = true
+toc = true
+displayrssicon = true
+
+[[menu.main]]
+name = "posts"
+weight = 100
+identifier = "posts"
+url = "posts/"
+
+[[menu.main]]
+name = "about"
+identifier = "about"
+weight = 200
+url = "about/"
