@@ -15,6 +15,9 @@ keywords = "blog,machine learning,deep learning,hpc,data science,python"
 
 [params.social]
 github = "ahmetevcii"
+linkedin = "ahmet-evci-473137248"
+twitter = "ahmetevc1_"
+email = "ahmetevci899@gmail.com"
 
 [params.extra]
 copyright = "(c) 2026. Ahmet Evci."
