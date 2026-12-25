@@ -111,6 +111,12 @@
         else if (t && t.hidden) a.closest('li').hidden = true;
       });
     }
+    var toc = document.getElementById('TableOfContents');
+    if (toc) {
+      var anyVisible = Array.prototype.some.call(toc.querySelectorAll('li'), function (li) { return !li.hidden; });
+      var wrap = toc.closest('nav') || toc;
+      wrap.hidden = !anyVisible;
+    }
   }
   function translateAbout(lang) {
     var box = document.querySelector('#content-pane .content');

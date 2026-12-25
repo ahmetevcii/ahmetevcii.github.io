@@ -1,5 +1,4 @@
 baseURL = "https://ahmetevcii.github.io/"
-languageCode = "en-US"
 title = "Ahmet Evci"
 theme = "hugo-goa"
 
