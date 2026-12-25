@@ -1,5 +1,13 @@
 +++
 date = '{{ .Date }}'
 draft = true
-title = '{{ replace .File.ContentBaseName "-" " " | title }}'
+title = 'English title / Türkçe başlık'
 +++
+
+**TR**
+
+Türkçe metin buraya.
+
+**EN**
+
+English text goes here.

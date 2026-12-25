@@ -1,8 +1,31 @@
 +++
-title = "Hello World: Why I'm Learning in Public"
+title = "Hello World: Why I'm Learning in Public / Merhaba Dünya: Neden Herkese Açık Öğreniyorum"
 date = 2026-12-12T04:00:00+03:00
 draft = false
 +++
+
+**TR**
+
+Merhaba, ben Ahmet, Türkiye'den bir Veri Bilimi ve Analitiği öğrencisiyim.
+
+Bu blogu makine öğrenmesi, derin öğrenme ve yüksek performanslı hesaplama (HPC) hakkında öğrendiklerimi kayıt altına almak için açtım. Bir şeyi yazmak onu doğru anlamaya zorluyor, paylaşmak da beni sorumlu tutuyor.
+
+## Üzerinde çalıştıklarım
+
+Önümüzdeki aylarda şunları planlıyorum:
+
+- Harvard'ın CS50 dersini bitirmek ve bu sırada C öğrenmek
+- MIT ve fast.ai gibi derin öğrenme kurslarını almak
+- Küçük projeler yapıp [GitHub](https://github.com/ahmetevcii)'da yayımlamak
+- Öğrendiklerimi, yaptığım hatalar dahil, yazmak
+
+## Hedefim
+
+Veri bilimi ile yüksek performanslı hesaplamanın kesiştiği yerde güçlü bir mühendis olmak ve ileride ABD'de okuyup çalışmak istiyorum.
+
+Benzer bir yoldaysan [LinkedIn](https://www.linkedin.com/in/ahmet-evci-473137248/) veya X üzerinden bana ulaşabilirsin. Bir sonraki yazıda görüşürüz.
+
+**EN**
 
 Hi, I'm Ahmet, a Data Science and Analytics student from Turkey.
 
